@@ -7,14 +7,16 @@ Using hueshelly is quite simple. Just download a prebuilt binary from the releas
 * Launch the hueshelly binary. You can look at the log output or invoke http://localhost:<port>/groups (default port is 8090) to see if hueshelly is able to get all your groups and lights from the hue bridge.
 
 * Enter your hueshelly URL as an I/O action on you shelly for On and Off. 
-** This images demonstrates your URL if hueshelly is running on port 8090 and you want to toggle a light with the id 6:
-[[/images/singleLightIoOn.png|Image showing Shelly configuration for a single light with an I/O action for On]]
 
-[[/images/singleLightIoOff.png|Image showing Shelly configuration for a single light with an I/O action for Off]]
+  * This images demonstrates your URL if hueshelly is running on port 8090 and you want to toggle a light with the id 6:
 
-** This images demonstrates your URL if hueshelly is running on port 8090 and you want to toggle all lights inside a group named 'Küche':
+  [[/images/singleLightIoOn.png|Image showing Shelly configuration for a single light with an I/O action for On]]
 
-[[/images/singleLightIoOn.png|Image showing Shelly configuration for a hue group with an I/O action for On]]
+  [[/images/singleLightIoOff.png|Image showing Shelly configuration for a single light with an I/O action for Off]]
 
-[[/images/singleLightIoOn.png|Image showing Shelly configuration for a hue group with an I/O action for On]]
+  * This images demonstrates your URL if hueshelly is running on port 8090 and you want to toggle all lights inside a group named 'Küche':
+
+  [[/images/singleLightIoOn.png|Image showing Shelly configuration for a hue group with an I/O action for On]]
+
+  [[/images/singleLightIoOn.png|Image showing Shelly configuration for a hue group with an I/O action for On]]
 
